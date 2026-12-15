@@ -85,27 +85,6 @@
 | UI | react-icons, react-datepicker, react-switch, react-textarea-autosize, date-fns |
 | Lint | ESLint 9 |
 
-<br>
-
-## 시작하기
-
-백엔드 서버가 `http://localhost:8080` 에서 실행 중이어야 합니다. (API 기본 경로: `/api`)
-
-```bash
-git clone https://github.com/ryvvoo/baekji-client.git
-cd baekji-client
-npm install
-npm run dev
-```
-
-### 스크립트
-
-| 명령어 | 설명 |
-| --- | --- |
-| `npm run dev` | 개발 서버 실행 (`/api` 요청은 `localhost:8080`으로 프록시) |
-| `npm run build` | 프로덕션 빌드 |
-| `npm run preview` | 빌드 결과 미리보기 |
-| `npm run lint` | ESLint 검사 |
 
 <br>
 
