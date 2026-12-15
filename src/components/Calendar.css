@@ -1,0 +1,270 @@
+.mainStudy {
+    padding: 10px 100px;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+}
+
+.calendar {
+    flex:1;
+    /* box-shadow: 1px 1px 10px 0 var(--color-main);
+    border-radius: 20px; */
+
+}
+
+.CalHeader{
+    display: flex;
+    justify-content: start;   
+    align-items: center;        
+    text-align: center; 
+    height: 10%;
+    gap: 10px;
+}
+
+.weekdays{
+    display: grid; 
+    grid-template-columns: repeat(7, 1fr); 
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.cells .row { 
+    display: grid; 
+    grid-template-columns: repeat(7, 1fr); 
+}
+
+.cells {
+    box-shadow: 1px 1px 5px 0 var(--color-main);
+}
+
+.cell { 
+    padding: 3px; 
+    text-align: center; 
+    cursor: pointer; 
+    height: 70px;
+    border-top: 1px solid var(--color-main)
+}
+
+.cell-date{
+    text-align: start;
+}
+
+.exam-count{
+    font-size: 0.8rem;
+    /* background-color: var(--color-sub); */
+    background-color: #61ABE1 ;
+}
+
+.cell-count {
+    font-size: 0.8rem;
+    background-color: #D9D9D9;
+}
+
+.cell.disabled { 
+    color: #a0aec0; 
+}
+
+.cell.selected { 
+    /* background-color: var(--color-point); */
+    background-color: #E6EEFF;
+}
+
+
+/* 오른쪽 학습 일정 세부내용 부분 */
+.detail{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+    overflow-y: auto;
+    
+}
+
+.detailDate{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+}
+
+.addDetail{
+    display: flex;
+    gap: 10px;
+}
+
+.StudyButton{
+    border: 1px solid;
+    padding: 3px 10px;
+    border-radius: 5px;
+}
+
+.studyDetail{
+    text-align: start; 
+}
+
+
+/* 오른쪽 Study.css에 대한 부분 */
+.StudySche, .ExamItem{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+}
+
+.StudyBtns {
+    display: flex;
+    gap: 10px;
+}
+
+.NoSchedule{
+    border: 1px solid gray;
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px;
+
+}
+/* 
+.StudyList{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border: 1px solid gray;
+    border-radius: 20px;
+    padding: 5px;
+} */
+
+.studySection {
+  background: #f7f7f7;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.studyLabel {
+  font-weight: bold;
+  margin-bottom: 0.75rem;
+  color: #333;
+}
+
+.icon-new {
+  color: #25365F;
+  font-size: 1rem;
+}
+
+.icon-completed {
+  color: #F87171;
+  font-size: 1rem;
+}
+
+.StudyItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.StudyGroup{
+    display: flex;
+    gap: 20px;
+}
+
+.StudyItem:last-child {
+  border-bottom: none;
+}
+
+.StudyTitle {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* 학습하기 버튼 */
+.StudyBtn {
+    border: 1px solid;
+    width: 100px;
+    padding: 3px;
+    border-radius: 8px;
+    background-color: var(--color-main);
+    color: var(--color-point);
+}
+
+.ResultBtn{
+    border: 2px solid var(--color-main);
+    width: 100px;
+    padding: 3px;
+    border-radius: 8px;
+}
+
+.examSchedule{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background-color: var(--color-sub);
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.noExam{
+    display: none;
+}
+
+.testIcon{
+    width: 20px;
+}
+
+.ExamTitle{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total_sche{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+/* 전체 박스 */
+.examSection {
+  background: var(--color-sub);
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* 라벨 */
+.examLabel {
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+/* 각 시험 항목 */
+.ExamItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* 마지막 항목은 구분선 제거 */
+.ExamItem:last-child {
+  border-bottom: none;
+}
+
+/* 아이콘 + 제목 영역 */
+.ExamTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 시험 아이콘 */
+.testIcon {
+  width: 20px;
+  height: 20px;
+}
